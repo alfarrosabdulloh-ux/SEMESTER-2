@@ -1,0 +1,4 @@
+ Setelah saya melihat halaman utama YouTube, terlihat bahwa banyak komponen yang digunakan berulang seperti VideoThumbnail dan SidebarMenu. 
+ Jika membangun website ini hanya menggunakan document.querySelector() dan innerHTML, kodenya akan menjadi sangat panjang dan berulang. 
+ Setiap perubahan kecil pada satu komponen harus dilakukan di banyak tempat. Hal ini membuat website sulit dikembangkan dan tidak efisien. 
+ Dengan konsep komponen, satu bagian bisa digunakan kembali tanpa menulis ulang kode.
